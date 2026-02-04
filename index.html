@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>時計の学習 - 追いこし</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>⏰ 時計の学習 - 追いこし</h1>
+        </header>
+
+        <main>
+            <div class="clock-container">
+                <canvas id="clockCanvas" width="400" height="400"></canvas>
+            </div>
+
+            <div class="time-display" id="timeDisplay">0:00</div>
+
+            <div class="arrow-controls">
+                <button class="arrow-btn" id="leftBtn" aria-label="戻る">◀</button>
+                <button class="arrow-btn" id="rightBtn" aria-label="進む">▶</button>
+            </div>
+
+            <div class="overtake-counter">
+                <span class="counter-label">追いこし回数:</span>
+                <span class="counter-value" id="overtakeCount">0</span>
+                <span class="counter-unit">回</span>
+            </div>
+
+            <div class="time-input-section">
+                <div class="time-input-group">
+                    <input type="number" id="hourInput" min="0" max="23" value="0" class="time-input">
+                    <span class="time-separator">時</span>
+                    <input type="number" id="minuteInput" min="0" max="59" value="0" class="time-input">
+                    <span class="time-separator">分</span>
+                    <button class="jump-btn" id="jumpBtn">ジャンプ</button>
+                </div>
+            </div>
+
+            <div class="overtake-log-section">
+                <div class="log-header">
+                    <span class="log-title">📝 追いこし時刻の記録</span>
+                    <button class="clear-log-btn" id="clearLogBtn">クリア</button>
+                </div>
+                <div class="overtake-log" id="overtakeLog">
+                    <p class="log-empty">まだ記録がありません</p>
+                </div>
+            </div>
+
+            <div class="reset-section">
+                <button class="reset-btn" id="resetBtn">リセット</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
